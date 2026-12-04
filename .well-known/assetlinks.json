@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.karthikshetty.villagecricket",
-    "sha256_cert_fingerprints": ["85:79:97:62:07:5A:4F:E2:65:4F:27:9C:85:3F:BA:76:53:B4:70:C9:88:42:A9:F8:BE:27:43:40:C7:52:5B:22"]
+    "sha256_cert_fingerprints": ["A3:B7:AF:1B:73:D4:73:1F:13:16:18:7A:7B:9E:33:0C:A1:B3:9A:54:68:D8:6F:64:12:20:91:1C:AA:C4:6E:2E", "85:79:97:62:07:5A:4F:E2:65:4F:27:9C:85:3F:BA:76:53:B4:70:C9:88:42:A9:F8:BE:27:43:40:C7:52:5B:22"]
   }
 }]
