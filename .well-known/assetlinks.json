@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.karthikshetty.villagecricket",
+    "sha256_cert_fingerprints": ["85:79:97:62:07:5A:4F:E2:65:4F:27:9C:85:3F:BA:76:53:B4:70:C9:88:42:A9:F8:BE:27:43:40:C7:52:5B:22"]
+  }
+}]
